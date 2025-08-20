@@ -1,0 +1,31 @@
+body {
+  background: #f7fbfc;
+  font-family: Arial, sans-serif;
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 6px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+button {
+  background: #29c624ff;
+  color: #ffffffff;
+  padding: 7px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+button[type="button"] {
+  background: #eee;
+  color: #24c644ff;
+}
+
+button:hover {
+  opacity: 0.93;
+}
